@@ -1,0 +1,29 @@
+.shelf-wall.markdown-preview-view {
+  --line-width: min(1480px, 94%);
+  --max-width: 96%;
+  --container-img-width: var(--line-width);
+  --container-img-max-width: 96%;
+  --file-line-width: 1580px;
+  --cards-columns: repeat(auto-fit,minmax(min(210px,100%),1fr));
+  --cards-aspect-ratio: 640/390;
+  --cards-image-fit: cover;
+  --cards-image-height: none;
+  --cards-padding: 0px;
+}
+.shelf-wall.markdown-preview-view .markdown-preview-sizer {max-width:1580px;width:100%;margin-inline:auto;}
+.shelf-wall.markdown-preview-view h1 {font:650 clamp(32px,3.3vw,54px)/1.18 "Microsoft YaHei",sans-serif;letter-spacing:.025em;margin:0 0 .35em;}
+.shelf-wall.markdown-preview-view .el-p p {color:var(--text-muted);font-size:.91em;line-height:1.6;margin:.35em 0;}
+.shelf-wall.markdown-preview-view .el-p a {color:var(--text-normal);text-underline-offset:4px;}
+.shelf-wall.markdown-preview-view div > ul {margin-top:15px;gap:14px;}
+.shelf-wall.markdown-preview-view div > ul > li {position:relative;padding:0;min-width:0;border-radius:8px;overflow:hidden;background:var(--background-secondary);}
+.shelf-wall.markdown-preview-view div > ul > li > .image-embed {border-radius:0;width:100%;overflow:hidden;}
+.shelf-wall.markdown-preview-view div > ul > li img {width:100%;display:block;}
+.shelf-wall.markdown-preview-view div > ul > li > ul {padding:12px 13px 14px;margin:0;line-height:1.52;}
+.shelf-wall.markdown-preview-view div > ul > li > ul > li {padding:0;margin:0;line-height:1.5;}
+.shelf-wall.markdown-preview-view div > ul > li > ul > li:first-child {font-size:17px;font-weight:650;}
+.shelf-wall.markdown-preview-view div > ul > li > ul > li:first-child a {color:var(--text-normal);text-decoration:none;}
+.shelf-wall.markdown-preview-view div > ul > li > ul > li:first-child a::after {content:"";position:absolute;inset:0;z-index:2;}
+.shelf-wall.markdown-preview-view div > ul > li > ul > li:nth-child(2) {font-size:13px;margin:.35em 0 .6em;color:var(--text-muted);}
+.shelf-wall.markdown-preview-view div > ul > li > ul > li:nth-child(3) {font-size:12px;color:var(--text-muted);}
+.shelf-wall.markdown-preview-view div > ul > li:hover {border-color:var(--text-accent);}
+.shelf-wall.markdown-preview-view div > ul > li > a.internal-link:first-child {display:block;padding:14px 13px 0;font-size:17px;font-weight:650;color:var(--text-normal);text-decoration:none;}

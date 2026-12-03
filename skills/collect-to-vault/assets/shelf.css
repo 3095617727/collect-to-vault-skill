@@ -1,0 +1,7 @@
+.shelf-page.markdown-preview-view { --file-line-width: 820px; --p-spacing: 1.12rem; --line-height-normal: 1.85; }
+.shelf-page h1,.shelf-page h2,.shelf-page h3 {font-family: "Source Han Serif SC","Noto Serif CJK SC","Songti SC","STSong","SimSun",serif;letter-spacing:.025em;}
+.shelf-page h1 {font-size:clamp(2rem,4vw,3.5rem);line-height:1.2;margin:1.4rem 0 .75rem;}
+.shelf-page h2 {border-top:1px solid var(--background-modifier-border);padding-top:1.05rem;margin-top:2rem;}
+.shelf-page .image-embed img {width:100%;max-height:285px;object-fit:cover;border-radius:4px;}
+.shelf-page blockquote {border-left:3px solid #b76546;padding:.65rem 1rem;background:var(--background-secondary);color:var(--text-normal);}
+.shelf-page a.internal-link {text-decoration-thickness:1px;text-underline-offset:.2em;}

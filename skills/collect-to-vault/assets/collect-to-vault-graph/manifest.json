@@ -1,0 +1,9 @@
+{
+  "id": "collect-to-vault-graph",
+  "name": "收藏成书 · 关系图谱",
+  "version": "2.2.0",
+  "minAppVersion": "1.9.0",
+  "description": "在全局关系图谱中浏览收藏主题、笔记和跨主题关联。",
+  "author": "收藏成书",
+  "isDesktopOnly": false
+}
